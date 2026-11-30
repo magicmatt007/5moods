@@ -6,8 +6,8 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261130T113000
 DTEND:20261130T130000
-DTSTAMP:20261129T050952Z
-UID:five-moods-zug-2026-11-30-5406370ebc02@5moods
+DTSTAMP:20261130T051222Z
+UID:five-moods-zug-2026-11-30-ce14c390435b@5moods
 DESCRIPTION:DAILY'S\n-------\nPaniertes Pouletschnitzel\nmit Pommes Frites
    und Grillgemüse\nCHF 17.90\n(Laktosefrei)\n\n\nHEALTHY CHOICE\n-------
  -------\nGebackene Dorschfilets\nmit Zitrone\, Salzkartoffeln\, Mangold un
@@ -15,17 +15,16 @@ DESCRIPTION:DAILY'S\n-------\nPaniertes Pouletschnitzel\nmit Pommes Frites
  -\nKalbsgeschnetzeltes\nmit Beilagen vom Free Choice und Salatbuffet  Pro 
  100g\nCHF 3.90\n\n\nTASTE OF ITALY\n--------------\nÄlpler Magronen\nPas
  ta mit Kartoffeln\, Rahm\, Röstzwiebeln und Apfelmus   Zusätzlich Speck 
- CHF 2.00\nCHF 15.90\n(Vegetarisch)\n\n\nCHEF’S CHOICE\n-------------\nR
- inds Ribeyesteak\nChimichurri Country Cuts Bimi Broccoli\nCHF 26.90\n(Glu
- tenfrei)
+ CHF 2.00\nCHF 15.90\n(Vegetarisch)\n\n\nCHEF’S CHOICE\n-------------\nG
+ ulaschsuppe\nmit einem Knoblauch Baguette\nCHF 19.90
 LOCATION:Five Moods (Siemens\, Zug)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261201T113000
 DTEND:20261201T130000
-DTSTAMP:20261129T050952Z
-UID:five-moods-zug-2026-12-01-133bdd17a71c@5moods
+DTSTAMP:20261130T051222Z
+UID:five-moods-zug-2026-12-01-90d6f46a9fa8@5moods
 DESCRIPTION:DAILY'S\n-------\nKalbsbrätkügeli\nim Blätterteigpastetli\,
   mit Frittierten Kartoffeln und Broccoli\nCHF 15.90\n\n\nHEALTHY CHOICE\n
  --------------\nLinsen Tempeh Patty\nmit New Roots Kräuter-Dip\, UrDinkel
@@ -33,15 +32,15 @@ DESCRIPTION:DAILY'S\n-------\nKalbsbrätkügeli\nim Blätterteigpastetli\,
  frei)\n\n\nFREE CHOICE\n-----------\nTex-Mex Buffet\nmit Beilagen vom Free
   Choice und Salatbuffet  Pro 100g\nCHF 3.90\n(Laktosefrei)\n\n\nTASTE OF 
  ITALY\n--------------\nRigatoni\nmit Rahmsauce Schinken und Champignon\nCH
- F 16.50\n\n\nCHEF’S CHOICE\n-------------\nGulaschsuppe\nmit einem Knob
- lauch Baguette\nCHF 19.90
+ F 16.50\n\n\nCHEF’S CHOICE\n-------------\nRinds Ribeyesteak\nChimichur
+ ri Country Cuts Bimi Broccoli\nCHF 26.90\n(Glutenfrei)
 LOCATION:Five Moods (Siemens\, Zug)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261202T113000
 DTEND:20261202T130000
-DTSTAMP:20261129T050952Z
+DTSTAMP:20261130T051222Z
 UID:five-moods-zug-2026-12-02-443dd10c8524@5moods
 DESCRIPTION:DAILY'S\n-------\nRotes Gemüse Thai Curry\nmit Jasminreis und
   Sprossen  zusätzlicher Pouletspiess CHF 6.00\nCHF 15.90\n(Vegan\, Lakto
@@ -61,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261203T113000
 DTEND:20261203T130000
-DTSTAMP:20261129T050952Z
+DTSTAMP:20261130T051222Z
 UID:five-moods-zug-2026-12-03-86ed73a97044@5moods
 DESCRIPTION:DAILY'S\n-------\nSchweins-Geschnetzeltes\nmit Speck-Sauce\, K
  artoffelstock und glasierten Karotten\nCHF 17.90\n\n\nHEALTHY CHOICE\n---
@@ -78,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261204T113000
 DTEND:20261204T130000
-DTSTAMP:20261129T050952Z
+DTSTAMP:20261130T051222Z
 UID:five-moods-zug-2026-12-04-37f6384963f0@5moods
 DESCRIPTION:DAILY'S\n-------\nG'Hackets und Hörnli\nmit Apfelmus und Reib
  käse\nCHF 15.90\n\n\nHEALTHY CHOICE\n--------------\nGemüsebuffet\nBunt

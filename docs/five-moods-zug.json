@@ -1,6 +1,6 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-11-29T05:09:52+00:00",
+  "updated_utc": "2026-11-30T05:12:22+00:00",
   "days": {
     "2026-11-30": [
       {
@@ -39,12 +39,10 @@
       },
       {
         "category": "Chef’s Choice",
-        "dish": "Rinds Ribeyesteak",
-        "description": "Chimichurri Country Cuts Bimi Broccoli",
-        "price": "CHF 26.90",
-        "tags": [
-          "Glutenfrei"
-        ]
+        "dish": "Gulaschsuppe",
+        "description": "mit einem Knoblauch Baguette",
+        "price": "CHF 19.90",
+        "tags": []
       }
     ],
     "2026-12-01": [
@@ -83,10 +81,12 @@
       },
       {
         "category": "Chef’s Choice",
-        "dish": "Gulaschsuppe",
-        "description": "mit einem Knoblauch Baguette",
-        "price": "CHF 19.90",
-        "tags": []
+        "dish": "Rinds Ribeyesteak",
+        "description": "Chimichurri Country Cuts Bimi Broccoli",
+        "price": "CHF 26.90",
+        "tags": [
+          "Glutenfrei"
+        ]
       }
     ],
     "2026-12-02": [
@@ -266,12 +266,10 @@
         },
         {
           "category": "Chef’s Choice",
-          "dish": "Rinds Ribeyesteak",
-          "description": "Chimichurri Country Cuts Bimi Broccoli",
-          "price": "CHF 26.90",
-          "tags": [
-            "Glutenfrei"
-          ]
+          "dish": "Gulaschsuppe",
+          "description": "mit einem Knoblauch Baguette",
+          "price": "CHF 19.90",
+          "tags": []
         }
       ]
     },
@@ -313,10 +311,12 @@
         },
         {
           "category": "Chef’s Choice",
-          "dish": "Gulaschsuppe",
-          "description": "mit einem Knoblauch Baguette",
-          "price": "CHF 19.90",
-          "tags": []
+          "dish": "Rinds Ribeyesteak",
+          "description": "Chimichurri Country Cuts Bimi Broccoli",
+          "price": "CHF 26.90",
+          "tags": [
+            "Glutenfrei"
+          ]
         }
       ]
     },
