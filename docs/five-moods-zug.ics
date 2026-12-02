@@ -4,26 +4,9 @@ PRODID:-//Five Moods Menu//Five Moods (Siemens\, Zug)//DE
 X-WR-CALNAME:Mittagsmenu Five Moods (Siemens, Zug)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
-DTSTART:20261201T113000
-DTEND:20261201T130000
-DTSTAMP:20261201T051343Z
-UID:five-moods-zug-2026-12-01-90d6f46a9fa8@5moods
-DESCRIPTION:DAILY'S\n-------\nKalbsbrätkügeli\nim Blätterteigpastetli\,
-  mit Frittierten Kartoffeln und Broccoli\nCHF 15.90\n\n\nHEALTHY CHOICE\n
- --------------\nLinsen Tempeh Patty\nmit New Roots Kräuter-Dip\, UrDinkel
-  Kernotto\, gedünsteten Pastinaken und Kefen\nCHF 3.90\n(Vegan\, Laktose
- frei)\n\n\nFREE CHOICE\n-----------\nTex-Mex Buffet\nmit Beilagen vom Free
-  Choice und Salatbuffet  Pro 100g\nCHF 3.90\n(Laktosefrei)\n\n\nTASTE OF 
- ITALY\n--------------\nRigatoni\nmit Rahmsauce Schinken und Champignon\nCH
- F 16.50\n\n\nCHEF’S CHOICE\n-------------\nRinds Ribeyesteak\nChimichur
- ri Country Cuts Bimi Broccoli\nCHF 26.90\n(Glutenfrei)
-LOCATION:Five Moods (Siemens\, Zug)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261202T113000
 DTEND:20261202T130000
-DTSTAMP:20261201T051343Z
+DTSTAMP:20261202T051315Z
 UID:five-moods-zug-2026-12-02-443dd10c8524@5moods
 DESCRIPTION:DAILY'S\n-------\nRotes Gemüse Thai Curry\nmit Jasminreis und
   Sprossen  zusätzlicher Pouletspiess CHF 6.00\nCHF 15.90\n(Vegan\, Lakto
@@ -43,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261203T113000
 DTEND:20261203T130000
-DTSTAMP:20261201T051343Z
+DTSTAMP:20261202T051315Z
 UID:five-moods-zug-2026-12-03-86ed73a97044@5moods
 DESCRIPTION:DAILY'S\n-------\nSchweins-Geschnetzeltes\nmit Speck-Sauce\, K
  artoffelstock und glasierten Karotten\nCHF 17.90\n\n\nHEALTHY CHOICE\n---
@@ -60,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261204T113000
 DTEND:20261204T130000
-DTSTAMP:20261201T051343Z
+DTSTAMP:20261202T051315Z
 UID:five-moods-zug-2026-12-04-37f6384963f0@5moods
 DESCRIPTION:DAILY'S\n-------\nG'Hackets und Hörnli\nmit Apfelmus und Reib
  käse\nCHF 15.90\n\n\nHEALTHY CHOICE\n--------------\nGemüsebuffet\nBunt
@@ -77,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261207T113000
 DTEND:20261207T130000
-DTSTAMP:20261201T051343Z
+DTSTAMP:20261202T051315Z
 UID:five-moods-zug-2026-12-07-1d46e34c3312@5moods
 DESCRIPTION:DAILY'S\n-------\nPoulet Cordon Bleu\nmit Grillgemüse  und Po
  mmes Frites\nCHF 18.90\n(Laktosefrei)\n\n\nTASTE OF ITALY\n--------------
