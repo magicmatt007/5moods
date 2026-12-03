@@ -1,52 +1,7 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-02T05:13:15+00:00",
+  "updated_utc": "2026-12-03T05:13:05+00:00",
   "days": {
-    "2026-12-02": [
-      {
-        "category": "Daily's",
-        "dish": "Rotes Gemüse Thai Curry",
-        "description": "mit Jasminreis und Sprossen  zusätzlicher Pouletspiess CHF 6.00",
-        "price": "CHF 15.90",
-        "tags": [
-          "Vegan",
-          "Laktosefrei"
-        ]
-      },
-      {
-        "category": "Healthy Choice",
-        "dish": "Schonend gegarte Pouletbrust",
-        "description": "mit Salsa Verde,  Gemüse-Quinoa, gerösteten Maiskörnern und geröstetem Federkohl",
-        "price": "CHF 3.90",
-        "tags": [
-          "Glutenfrei",
-          "Laktosefrei"
-        ]
-      },
-      {
-        "category": "Free Choice",
-        "dish": "Kaninchen-Ragout",
-        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-        "price": "CHF 3.90",
-        "tags": []
-      },
-      {
-        "category": "Taste of Italy",
-        "dish": "Farfalle Salsiccia",
-        "description": "Pasta mit Tomatensauce, Schweinswurst Hackfleisch, und frischen Kräutern",
-        "price": "CHF 15.50",
-        "tags": [
-          "Laktosefrei"
-        ]
-      },
-      {
-        "category": "Chef’s Choice",
-        "dish": "The Papageno Burger",
-        "description": "Double Rindfleisch Patty mit Käse, im Brioche Bun, mit Smoky Chipotle Mayo, Zwiebelschweize, Lollosalat, Tomate, und gepickelte Radiesschen mit Pommes",
-        "price": "CHF 24.90",
-        "tags": []
-      }
-    ],
     "2026-12-03": [
       {
         "category": "Daily's",
@@ -77,7 +32,7 @@
         "category": "Taste of Italy",
         "dish": "Penne Tonno",
         "description": "mit Tomatensauce, Thon und Zwiebeln",
-        "price": "CHF 20.90",
+        "price": "CHF 16.90",
         "tags": []
       },
       {
@@ -143,7 +98,7 @@
         "category": "Daily's",
         "dish": "Poulet Cordon Bleu",
         "description": "mit Grillgemüse  und Pommes Frites",
-        "price": "CHF 18.90",
+        "price": "CHF 19.90",
         "tags": [
           "Laktosefrei"
         ]
@@ -152,62 +107,61 @@
         "category": "Taste of Italy",
         "dish": "Tortellini",
         "description": "mit Ricotta-Spinat füllung Tomatensauce und einem Menü-Salat",
-        "price": "CHF 14.90",
+        "price": "CHF 15.90",
         "tags": [
           "Vegetarisch"
+        ]
+      }
+    ],
+    "2026-12-08": [
+      {
+        "category": "Daily's",
+        "dish": "Maria Empfängnis",
+        "description": "Wir freuen uns Sie am Mittwoch 09.12.2026 wieder begrüssen zu dürfen",
+        "price": "CHF 0.00",
+        "tags": []
+      }
+    ],
+    "2026-12-09": [
+      {
+        "category": "Daily's",
+        "dish": "Kalbs Meatballs",
+        "description": "mit Rahmsauce, Bratkartoffeln und Ofengemüse",
+        "price": "CHF 18.90",
+        "tags": []
+      },
+      {
+        "category": "Free Choice",
+        "dish": "Emmentaler Cervelat",
+        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+        "price": "CHF 3.90",
+        "tags": [
+          "Glutenfrei",
+          "Laktosefrei"
+        ]
+      },
+      {
+        "category": "Taste of Italy",
+        "dish": "Pasta Gambaretti",
+        "description": "mit Tomatensauce Crevetten, Cherry Tomaten und Peperoncini",
+        "price": "CHF 15.90",
+        "tags": [
+          "Laktosefrei"
+        ]
+      },
+      {
+        "category": "Chef’s Choice",
+        "dish": "The Orient Express Burger",
+        "description": "Mungobohnen Patty im Sesambun mit gepickelten Zwiebeln, Salat, Hummus, grillierter Aubergine und  Koriander mit Kartoffelspalten",
+        "price": "CHF 20.50",
+        "tags": [
+          "Vegan",
+          "Laktosefrei"
         ]
       }
     ]
   },
   "by_weekday": {
-    "Mi": {
-      "date": "2026-12-02",
-      "entries": [
-        {
-          "category": "Daily's",
-          "dish": "Rotes Gemüse Thai Curry",
-          "description": "mit Jasminreis und Sprossen  zusätzlicher Pouletspiess CHF 6.00",
-          "price": "CHF 15.90",
-          "tags": [
-            "Vegan",
-            "Laktosefrei"
-          ]
-        },
-        {
-          "category": "Healthy Choice",
-          "dish": "Schonend gegarte Pouletbrust",
-          "description": "mit Salsa Verde,  Gemüse-Quinoa, gerösteten Maiskörnern und geröstetem Federkohl",
-          "price": "CHF 3.90",
-          "tags": [
-            "Glutenfrei",
-            "Laktosefrei"
-          ]
-        },
-        {
-          "category": "Free Choice",
-          "dish": "Kaninchen-Ragout",
-          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-          "price": "CHF 3.90",
-          "tags": []
-        },
-        {
-          "category": "Taste of Italy",
-          "dish": "Farfalle Salsiccia",
-          "description": "Pasta mit Tomatensauce, Schweinswurst Hackfleisch, und frischen Kräutern",
-          "price": "CHF 15.50",
-          "tags": [
-            "Laktosefrei"
-          ]
-        },
-        {
-          "category": "Chef’s Choice",
-          "dish": "The Papageno Burger",
-          "description": "Double Rindfleisch Patty mit Käse, im Brioche Bun, mit Smoky Chipotle Mayo, Zwiebelschweize, Lollosalat, Tomate, und gepickelte Radiesschen mit Pommes",
-          "price": "CHF 24.90",
-          "tags": []
-        }
-      ]
-    },
     "Do": {
       "date": "2026-12-03",
       "entries": [
@@ -240,7 +194,7 @@
           "category": "Taste of Italy",
           "dish": "Penne Tonno",
           "description": "mit Tomatensauce, Thon und Zwiebeln",
-          "price": "CHF 20.90",
+          "price": "CHF 16.90",
           "tags": []
         },
         {
@@ -312,7 +266,7 @@
           "category": "Daily's",
           "dish": "Poulet Cordon Bleu",
           "description": "mit Grillgemüse  und Pommes Frites",
-          "price": "CHF 18.90",
+          "price": "CHF 19.90",
           "tags": [
             "Laktosefrei"
           ]
@@ -321,9 +275,62 @@
           "category": "Taste of Italy",
           "dish": "Tortellini",
           "description": "mit Ricotta-Spinat füllung Tomatensauce und einem Menü-Salat",
-          "price": "CHF 14.90",
+          "price": "CHF 15.90",
           "tags": [
             "Vegetarisch"
+          ]
+        }
+      ]
+    },
+    "Di": {
+      "date": "2026-12-08",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Maria Empfängnis",
+          "description": "Wir freuen uns Sie am Mittwoch 09.12.2026 wieder begrüssen zu dürfen",
+          "price": "CHF 0.00",
+          "tags": []
+        }
+      ]
+    },
+    "Mi": {
+      "date": "2026-12-09",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Kalbs Meatballs",
+          "description": "mit Rahmsauce, Bratkartoffeln und Ofengemüse",
+          "price": "CHF 18.90",
+          "tags": []
+        },
+        {
+          "category": "Free Choice",
+          "dish": "Emmentaler Cervelat",
+          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+          "price": "CHF 3.90",
+          "tags": [
+            "Glutenfrei",
+            "Laktosefrei"
+          ]
+        },
+        {
+          "category": "Taste of Italy",
+          "dish": "Pasta Gambaretti",
+          "description": "mit Tomatensauce Crevetten, Cherry Tomaten und Peperoncini",
+          "price": "CHF 15.90",
+          "tags": [
+            "Laktosefrei"
+          ]
+        },
+        {
+          "category": "Chef’s Choice",
+          "dish": "The Orient Express Burger",
+          "description": "Mungobohnen Patty im Sesambun mit gepickelten Zwiebeln, Salat, Hummus, grillierter Aubergine und  Koriander mit Kartoffelspalten",
+          "price": "CHF 20.50",
+          "tags": [
+            "Vegan",
+            "Laktosefrei"
           ]
         }
       ]
