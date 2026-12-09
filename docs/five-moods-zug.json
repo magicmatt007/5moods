@@ -1,16 +1,7 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-08T05:09:42+00:00",
+  "updated_utc": "2026-12-09T05:11:49+00:00",
   "days": {
-    "2026-12-08": [
-      {
-        "category": "Daily's",
-        "dish": "Maria Empfängnis",
-        "description": "Wir freuen uns Sie am Mittwoch 09.12.2026 wieder begrüssen zu dürfen",
-        "price": "CHF 0.00",
-        "tags": []
-      }
-    ],
     "2026-12-09": [
       {
         "category": "Daily's",
@@ -159,21 +150,48 @@
         "price": "CHF 26.90",
         "tags": []
       }
+    ],
+    "2026-12-15": [
+      {
+        "category": "Daily's",
+        "dish": "Cannelloni Carne",
+        "description": "mit Rindfleischfüllung, Tomatensauce, Reibkäse und Menüsalat",
+        "price": "CHF 15.90",
+        "tags": []
+      },
+      {
+        "category": "Healthy Choice",
+        "dish": "Truten Piccata",
+        "description": "mit Tomatensauce, Purpur Weizen, Peperoni und Maisgemüse  Pro 100g",
+        "price": "CHF 3.90",
+        "tags": []
+      },
+      {
+        "category": "Free Choice",
+        "dish": "BBQ Buffet",
+        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+        "price": "CHF 3.90",
+        "tags": []
+      },
+      {
+        "category": "Taste of Italy",
+        "dish": "Pasta Luigi",
+        "description": "mit Tomatensauce Spinat, Cherrytomaten und Feta",
+        "price": "CHF 16.50",
+        "tags": [
+          "Vegetarisch"
+        ]
+      },
+      {
+        "category": "Chef’s Choice",
+        "dish": "The Farmer John Burger",
+        "description": "IP-SUISSE BBQ-Pulled Pork im Brioche Bun mit Eisbergsalat, Essiggurke, Tomate, Cheddar und Speckwürschtli mit Big Fries",
+        "price": "CHF 24.50",
+        "tags": []
+      }
     ]
   },
   "by_weekday": {
-    "Di": {
-      "date": "2026-12-08",
-      "entries": [
-        {
-          "category": "Daily's",
-          "dish": "Maria Empfängnis",
-          "description": "Wir freuen uns Sie am Mittwoch 09.12.2026 wieder begrüssen zu dürfen",
-          "price": "CHF 0.00",
-          "tags": []
-        }
-      ]
-    },
     "Mi": {
       "date": "2026-12-09",
       "entries": [
@@ -331,6 +349,48 @@
           "dish": "Rinds-Paillard",
           "description": "mit Rosmarin-Jus, mediterrane Gnocchi und Ratatouille",
           "price": "CHF 26.90",
+          "tags": []
+        }
+      ]
+    },
+    "Di": {
+      "date": "2026-12-15",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Cannelloni Carne",
+          "description": "mit Rindfleischfüllung, Tomatensauce, Reibkäse und Menüsalat",
+          "price": "CHF 15.90",
+          "tags": []
+        },
+        {
+          "category": "Healthy Choice",
+          "dish": "Truten Piccata",
+          "description": "mit Tomatensauce, Purpur Weizen, Peperoni und Maisgemüse  Pro 100g",
+          "price": "CHF 3.90",
+          "tags": []
+        },
+        {
+          "category": "Free Choice",
+          "dish": "BBQ Buffet",
+          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+          "price": "CHF 3.90",
+          "tags": []
+        },
+        {
+          "category": "Taste of Italy",
+          "dish": "Pasta Luigi",
+          "description": "mit Tomatensauce Spinat, Cherrytomaten und Feta",
+          "price": "CHF 16.50",
+          "tags": [
+            "Vegetarisch"
+          ]
+        },
+        {
+          "category": "Chef’s Choice",
+          "dish": "The Farmer John Burger",
+          "description": "IP-SUISSE BBQ-Pulled Pork im Brioche Bun mit Eisbergsalat, Essiggurke, Tomate, Cheddar und Speckwürschtli mit Big Fries",
+          "price": "CHF 24.50",
           "tags": []
         }
       ]
