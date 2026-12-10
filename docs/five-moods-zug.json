@@ -1,45 +1,7 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-09T05:11:49+00:00",
+  "updated_utc": "2026-12-10T05:12:20+00:00",
   "days": {
-    "2026-12-09": [
-      {
-        "category": "Daily's",
-        "dish": "Kalbs Meatballs",
-        "description": "mit Rahmsauce, Bratkartoffeln und Ofengemüse",
-        "price": "CHF 18.90",
-        "tags": []
-      },
-      {
-        "category": "Free Choice",
-        "dish": "Emmentaler Cervelat",
-        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-        "price": "CHF 3.90",
-        "tags": [
-          "Glutenfrei",
-          "Laktosefrei"
-        ]
-      },
-      {
-        "category": "Taste of Italy",
-        "dish": "Pasta Gambaretti",
-        "description": "mit Tomatensauce Crevetten, Cherry Tomaten und Peperoncini",
-        "price": "CHF 15.90",
-        "tags": [
-          "Laktosefrei"
-        ]
-      },
-      {
-        "category": "Chef’s Choice",
-        "dish": "The Orient Express Burger",
-        "description": "Mungobohnen Patty im Sesambun mit gepickelten Zwiebeln, Salat, Hummus, grillierter Aubergine und  Koriander mit Kartoffelspalten",
-        "price": "CHF 20.50",
-        "tags": [
-          "Vegan",
-          "Laktosefrei"
-        ]
-      }
-    ],
     "2026-12-10": [
       {
         "category": "Daily's",
@@ -189,50 +151,34 @@
         "price": "CHF 24.50",
         "tags": []
       }
+    ],
+    "2026-12-16": [
+      {
+        "category": "Daily's",
+        "dish": "Weihnachts Menü",
+        "description": "Kalbs Nierstück mit Morchel-Sauce, Tagliatelle und gefüllter Tomate",
+        "price": "CHF 15.90",
+        "tags": []
+      },
+      {
+        "category": "Free Choice",
+        "dish": "Winterbuffet",
+        "description": "Mit Beilagen vom Free Choice- und Salatbuffet   pro 100g",
+        "price": "CHF 3.90",
+        "tags": []
+      },
+      {
+        "category": "Chef’s Choice",
+        "dish": "Weihnachtsmenü",
+        "description": "Serviettenknödel mit Pilzragout, Hollandaise Schaum und Micro Greens",
+        "price": "CHF 15.90",
+        "tags": [
+          "Vegetarisch"
+        ]
+      }
     ]
   },
   "by_weekday": {
-    "Mi": {
-      "date": "2026-12-09",
-      "entries": [
-        {
-          "category": "Daily's",
-          "dish": "Kalbs Meatballs",
-          "description": "mit Rahmsauce, Bratkartoffeln und Ofengemüse",
-          "price": "CHF 18.90",
-          "tags": []
-        },
-        {
-          "category": "Free Choice",
-          "dish": "Emmentaler Cervelat",
-          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-          "price": "CHF 3.90",
-          "tags": [
-            "Glutenfrei",
-            "Laktosefrei"
-          ]
-        },
-        {
-          "category": "Taste of Italy",
-          "dish": "Pasta Gambaretti",
-          "description": "mit Tomatensauce Crevetten, Cherry Tomaten und Peperoncini",
-          "price": "CHF 15.90",
-          "tags": [
-            "Laktosefrei"
-          ]
-        },
-        {
-          "category": "Chef’s Choice",
-          "dish": "The Orient Express Burger",
-          "description": "Mungobohnen Patty im Sesambun mit gepickelten Zwiebeln, Salat, Hummus, grillierter Aubergine und  Koriander mit Kartoffelspalten",
-          "price": "CHF 20.50",
-          "tags": [
-            "Vegan",
-            "Laktosefrei"
-          ]
-        }
-      ]
-    },
     "Do": {
       "date": "2026-12-10",
       "entries": [
@@ -392,6 +338,34 @@
           "description": "IP-SUISSE BBQ-Pulled Pork im Brioche Bun mit Eisbergsalat, Essiggurke, Tomate, Cheddar und Speckwürschtli mit Big Fries",
           "price": "CHF 24.50",
           "tags": []
+        }
+      ]
+    },
+    "Mi": {
+      "date": "2026-12-16",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Weihnachts Menü",
+          "description": "Kalbs Nierstück mit Morchel-Sauce, Tagliatelle und gefüllter Tomate",
+          "price": "CHF 15.90",
+          "tags": []
+        },
+        {
+          "category": "Free Choice",
+          "dish": "Winterbuffet",
+          "description": "Mit Beilagen vom Free Choice- und Salatbuffet   pro 100g",
+          "price": "CHF 3.90",
+          "tags": []
+        },
+        {
+          "category": "Chef’s Choice",
+          "dish": "Weihnachtsmenü",
+          "description": "Serviettenknödel mit Pilzragout, Hollandaise Schaum und Micro Greens",
+          "price": "CHF 15.90",
+          "tags": [
+            "Vegetarisch"
+          ]
         }
       ]
     }
