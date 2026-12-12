@@ -4,24 +4,9 @@ PRODID:-//Five Moods Menu//Five Moods (Siemens\, Zug)//DE
 X-WR-CALNAME:Mittagsmenu Five Moods (Siemens, Zug)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
-DTSTART:20261211T113000
-DTEND:20261211T130000
-DTSTAMP:20261211T051207Z
-UID:five-moods-zug-2026-12-11-4fb5c5073896@5moods
-DESCRIPTION:DAILY'S\n-------\nSchweins-schnitzel "Wiener Art"\nmit Frittie
- rten Kartoffeln und glasierte Karotten\nCHF 19.50\n\n\nHEALTHY CHOICE\n--
- ------------\nGemüsebuffet\nBuntes Gemüsebuffet mit allerlei köstlichke
- iten\nCHF 3.90\n(Vegan\, Glutenfrei\, Laktosefrei)\n\n\nFREE CHOICE\n----
- -------\nFree Choice Buffet\nmit Beilagen vom Free Choice- und Salatbuffet
- .    pro 100g\nCHF 3.90\n\n\nCHEF’S CHOICE\n-------------\nÄlpler Magr
- onen\nmit Reibkäse und Apfelmus\nCHF 15.90\n(Vegetarisch)
-LOCATION:Five Moods (Siemens\, Zug)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261214T113000
 DTEND:20261214T130000
-DTSTAMP:20261211T051207Z
+DTSTAMP:20261212T051142Z
 UID:five-moods-zug-2026-12-14-75069f32522e@5moods
 DESCRIPTION:DAILY'S\n-------\nPoulet Meatballs\nmit Pfeffersauce\,  Countr
  y Cuts  und Tex-Mex Gemüse\nCHF 17.90\n\n\nHEALTHY CHOICE\n-------------
@@ -38,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261215T113000
 DTEND:20261215T130000
-DTSTAMP:20261211T051207Z
+DTSTAMP:20261212T051142Z
 UID:five-moods-zug-2026-12-15-b7b5155e9ee8@5moods
 DESCRIPTION:DAILY'S\n-------\nCannelloni Carne\nmit Rindfleischfüllung\, 
  Tomatensauce\, Reibkäse und Menüsalat\nCHF 15.90\n\n\nHEALTHY CHOICE\n-
@@ -56,21 +41,22 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261216T113000
 DTEND:20261216T130000
-DTSTAMP:20261211T051207Z
-UID:five-moods-zug-2026-12-16-4bf80dc059ef@5moods
+DTSTAMP:20261212T051142Z
+UID:five-moods-zug-2026-12-16-f209effae46a@5moods
 DESCRIPTION:DAILY'S\n-------\nWeihnachts Menü\nKalbs Nierstück mit Morch
- el-Sauce\, Tagliatelle und Bohnen\nCHF 15.90\n\n\nFREE CHOICE\n----------
- -\nWinterbuffet\nMit Beilagen vom Free Choice- und Salatbuffet   pro 100g
- \nCHF 3.90\n\n\nCHEF’S CHOICE\n-------------\nWeihnachtsmenü\nServiett
- enknödel mit Pilzragout\, Hollandaise Schaum und Micro Greens\nCHF 15.90
- \n(Vegetarisch)
+ el-Sauce\, Tagliatelle und Bohnen\nCHF 15.90\n\n\nHEALTHY CHOICE\n-------
+ -------\nWeihnachts Menü\nKalbs Nierstück mit Morchel-Sauce\, Tagliatell
+ e und Bohnen\nCHF 15.90\n\n\nFREE CHOICE\n-----------\nWinterbuffet\nMit 
+ Beilagen vom Free Choice- und Salatbuffet   pro 100g\nCHF 3.90\n\n\nCHEF
+ ’S CHOICE\n-------------\nWeihnachtsmenü\nServiettenknödel mit Pilzrag
+ out\, Hollandaise Schaum und Micro Greens\nCHF 15.90\n(Vegetarisch)
 LOCATION:Five Moods (Siemens\, Zug)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261217T113000
 DTEND:20261217T130000
-DTSTAMP:20261211T051207Z
+DTSTAMP:20261212T051142Z
 UID:five-moods-zug-2026-12-17-500b71d8d095@5moods
 DESCRIPTION:DAILY'S\n-------\nGemüse Nuggets\nSweet-Chili-Sauce\, Gebrate
  nen Nudeln\, und Wokgemüse mit Sprossen\nCHF 15.90\n(Vegetarisch)\n\n\nH
@@ -82,6 +68,23 @@ DESCRIPTION:DAILY'S\n-------\nGemüse Nuggets\nSweet-Chili-Sauce\, Gebrate
   Kräutern\nCHF 16.50\n\n\nCHEF’S CHOICE\n-------------\nRaclette Class
  ic\nmit Kartoffeln und Essiggemüse\nCHF 17.90\n(Vegetarisch\, Glutenfrei
  \, Laktosefrei)
+LOCATION:Five Moods (Siemens\, Zug)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
+DTSTART:20261218T113000
+DTEND:20261218T130000
+DTSTAMP:20261212T051142Z
+UID:five-moods-zug-2026-12-18-65f4130423a5@5moods
+DESCRIPTION:DAILY'S\n-------\nPasta-Plausch\nmit drei verschiedenen Saucen
+ \, Salsicciasauce\, Tomatensauce und Kräuter-Rahmsauce\, Reibkäse und ei
+ n Menü-Salat\nCHF 15.90\n\n\nHEALTHY CHOICE\n--------------\nGemüsebuff
+ et\nim Free Choice inkludiert  Pro 100g\nCHF 3.90\n(Vegan\, Laktosefrei)
+ \n\n\nFREE CHOICE\n-----------\nSeelachsfilet Müllerin Art\nmit Beilagen 
+ vom Free Choice- und Salatbuffet.    pro 100g\nCHF 3.90\n\n\nTASTE OF ITA
+ LY\n--------------\nPizza & Pasta\nImmer von Montag bis Donnerstag\nCHF 0
+ .00\n\n\nCHEF’S CHOICE\n-------------\nPoulet Cordon-Bleu\nPommes Frites
+  und Rüebli\nCHF 20.90
 LOCATION:Five Moods (Siemens\, Zug)
 END:VEVENT
 END:VCALENDAR

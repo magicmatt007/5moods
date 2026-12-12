@@ -1,43 +1,7 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-11T05:12:07+00:00",
+  "updated_utc": "2026-12-12T05:11:42+00:00",
   "days": {
-    "2026-12-11": [
-      {
-        "category": "Daily's",
-        "dish": "Schweins-schnitzel \"Wiener Art\"",
-        "description": "mit Frittierten Kartoffeln und glasierte Karotten",
-        "price": "CHF 19.50",
-        "tags": []
-      },
-      {
-        "category": "Healthy Choice",
-        "dish": "Gemüsebuffet",
-        "description": "Buntes Gemüsebuffet mit allerlei köstlichkeiten",
-        "price": "CHF 3.90",
-        "tags": [
-          "Vegan",
-          "Glutenfrei",
-          "Laktosefrei"
-        ]
-      },
-      {
-        "category": "Free Choice",
-        "dish": "Free Choice Buffet",
-        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-        "price": "CHF 3.90",
-        "tags": []
-      },
-      {
-        "category": "Chef’s Choice",
-        "dish": "Älpler Magronen",
-        "description": "mit Reibkäse und Apfelmus",
-        "price": "CHF 15.90",
-        "tags": [
-          "Vegetarisch"
-        ]
-      }
-    ],
     "2026-12-14": [
       {
         "category": "Daily's",
@@ -125,6 +89,13 @@
         "tags": []
       },
       {
+        "category": "Healthy Choice",
+        "dish": "Weihnachts Menü",
+        "description": "Kalbs Nierstück mit Morchel-Sauce, Tagliatelle und Bohnen",
+        "price": "CHF 15.90",
+        "tags": []
+      },
+      {
         "category": "Free Choice",
         "dish": "Winterbuffet",
         "description": "Mit Beilagen vom Free Choice- und Salatbuffet   pro 100g",
@@ -185,48 +156,49 @@
           "Laktosefrei"
         ]
       }
+    ],
+    "2026-12-18": [
+      {
+        "category": "Daily's",
+        "dish": "Pasta-Plausch",
+        "description": "mit drei verschiedenen Saucen, Salsicciasauce, Tomatensauce und Kräuter-Rahmsauce, Reibkäse und ein Menü-Salat",
+        "price": "CHF 15.90",
+        "tags": []
+      },
+      {
+        "category": "Healthy Choice",
+        "dish": "Gemüsebuffet",
+        "description": "im Free Choice inkludiert  Pro 100g",
+        "price": "CHF 3.90",
+        "tags": [
+          "Vegan",
+          "Laktosefrei"
+        ]
+      },
+      {
+        "category": "Free Choice",
+        "dish": "Seelachsfilet Müllerin Art",
+        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+        "price": "CHF 3.90",
+        "tags": []
+      },
+      {
+        "category": "Taste of Italy",
+        "dish": "Pizza & Pasta",
+        "description": "Immer von Montag bis Donnerstag",
+        "price": "CHF 0.00",
+        "tags": []
+      },
+      {
+        "category": "Chef’s Choice",
+        "dish": "Poulet Cordon-Bleu",
+        "description": "Pommes Frites und Rüebli",
+        "price": "CHF 20.90",
+        "tags": []
+      }
     ]
   },
   "by_weekday": {
-    "Fr": {
-      "date": "2026-12-11",
-      "entries": [
-        {
-          "category": "Daily's",
-          "dish": "Schweins-schnitzel \"Wiener Art\"",
-          "description": "mit Frittierten Kartoffeln und glasierte Karotten",
-          "price": "CHF 19.50",
-          "tags": []
-        },
-        {
-          "category": "Healthy Choice",
-          "dish": "Gemüsebuffet",
-          "description": "Buntes Gemüsebuffet mit allerlei köstlichkeiten",
-          "price": "CHF 3.90",
-          "tags": [
-            "Vegan",
-            "Glutenfrei",
-            "Laktosefrei"
-          ]
-        },
-        {
-          "category": "Free Choice",
-          "dish": "Free Choice Buffet",
-          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-          "price": "CHF 3.90",
-          "tags": []
-        },
-        {
-          "category": "Chef’s Choice",
-          "dish": "Älpler Magronen",
-          "description": "mit Reibkäse und Apfelmus",
-          "price": "CHF 15.90",
-          "tags": [
-            "Vegetarisch"
-          ]
-        }
-      ]
-    },
     "Mo": {
       "date": "2026-12-14",
       "entries": [
@@ -322,6 +294,13 @@
           "tags": []
         },
         {
+          "category": "Healthy Choice",
+          "dish": "Weihnachts Menü",
+          "description": "Kalbs Nierstück mit Morchel-Sauce, Tagliatelle und Bohnen",
+          "price": "CHF 15.90",
+          "tags": []
+        },
+        {
           "category": "Free Choice",
           "dish": "Winterbuffet",
           "description": "Mit Beilagen vom Free Choice- und Salatbuffet   pro 100g",
@@ -384,6 +363,49 @@
             "Glutenfrei",
             "Laktosefrei"
           ]
+        }
+      ]
+    },
+    "Fr": {
+      "date": "2026-12-18",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Pasta-Plausch",
+          "description": "mit drei verschiedenen Saucen, Salsicciasauce, Tomatensauce und Kräuter-Rahmsauce, Reibkäse und ein Menü-Salat",
+          "price": "CHF 15.90",
+          "tags": []
+        },
+        {
+          "category": "Healthy Choice",
+          "dish": "Gemüsebuffet",
+          "description": "im Free Choice inkludiert  Pro 100g",
+          "price": "CHF 3.90",
+          "tags": [
+            "Vegan",
+            "Laktosefrei"
+          ]
+        },
+        {
+          "category": "Free Choice",
+          "dish": "Seelachsfilet Müllerin Art",
+          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+          "price": "CHF 3.90",
+          "tags": []
+        },
+        {
+          "category": "Taste of Italy",
+          "dish": "Pizza & Pasta",
+          "description": "Immer von Montag bis Donnerstag",
+          "price": "CHF 0.00",
+          "tags": []
+        },
+        {
+          "category": "Chef’s Choice",
+          "dish": "Poulet Cordon-Bleu",
+          "description": "Pommes Frites und Rüebli",
+          "price": "CHF 20.90",
+          "tags": []
         }
       ]
     }
