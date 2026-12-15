@@ -1,46 +1,7 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-14T05:12:57+00:00",
+  "updated_utc": "2026-12-15T05:12:40+00:00",
   "days": {
-    "2026-12-14": [
-      {
-        "category": "Daily's",
-        "dish": "Poulet Meatballs",
-        "description": "mit Pfeffersauce,  Country Cuts  und Tex-Mex Gemüse",
-        "price": "CHF 17.90",
-        "tags": []
-      },
-      {
-        "category": "Healthy Choice",
-        "dish": "Gemüse-Schnitzel",
-        "description": "mit Kräuter-Chili-Dip, Gemüse-Cous-Cous und Zucchetti-Pfanne",
-        "price": "CHF 3.90",
-        "tags": [
-          "Vegetarisch"
-        ]
-      },
-      {
-        "category": "Free Choice",
-        "dish": "Fish and Chips",
-        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-        "price": "CHF 3.90",
-        "tags": []
-      },
-      {
-        "category": "Taste of Italy",
-        "dish": "Penne Carbonara",
-        "description": "mit Rahmsauce, Speck und Reibkäse",
-        "price": "CHF 15.90",
-        "tags": []
-      },
-      {
-        "category": "Chef’s Choice",
-        "dish": "Rinds-Paillard",
-        "description": "mit Rosmarin-Jus, mediterrane Gnocchi und Ratatouille",
-        "price": "CHF 26.90",
-        "tags": []
-      }
-    ],
     "2026-12-15": [
       {
         "category": "Daily's",
@@ -196,51 +157,46 @@
         "price": "CHF 20.90",
         "tags": []
       }
+    ],
+    "2026-12-21": [
+      {
+        "category": "Daily's",
+        "dish": "Poulet Geschnetzeltes",
+        "description": "mit Champignonrahmsauce, frittierte Kartoffeln und Karotten",
+        "price": "CHF 18.90",
+        "tags": []
+      },
+      {
+        "category": "Healthy Choice",
+        "dish": "Chili sin Carne",
+        "description": "mit Pflanzen Hack, Trockenreis und Texmex Gemüse",
+        "price": "CHF 3.90",
+        "tags": [
+          "Vegan",
+          "Laktosefrei"
+        ]
+      },
+      {
+        "category": "Free Choice",
+        "dish": "Enten-Geschnetzeltes mit Satay-Sauce",
+        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+        "price": "CHF 3.90",
+        "tags": [
+          "Laktosefrei"
+        ]
+      },
+      {
+        "category": "Taste of Italy",
+        "dish": "Pasta Verdura",
+        "description": "Fusilli mit Rahmsauce, Zucchetti Cherrytomaten, Frühlingszwiebel und Pinienkerne",
+        "price": "CHF 15.90",
+        "tags": [
+          "Vegetarisch"
+        ]
+      }
     ]
   },
   "by_weekday": {
-    "Mo": {
-      "date": "2026-12-14",
-      "entries": [
-        {
-          "category": "Daily's",
-          "dish": "Poulet Meatballs",
-          "description": "mit Pfeffersauce,  Country Cuts  und Tex-Mex Gemüse",
-          "price": "CHF 17.90",
-          "tags": []
-        },
-        {
-          "category": "Healthy Choice",
-          "dish": "Gemüse-Schnitzel",
-          "description": "mit Kräuter-Chili-Dip, Gemüse-Cous-Cous und Zucchetti-Pfanne",
-          "price": "CHF 3.90",
-          "tags": [
-            "Vegetarisch"
-          ]
-        },
-        {
-          "category": "Free Choice",
-          "dish": "Fish and Chips",
-          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-          "price": "CHF 3.90",
-          "tags": []
-        },
-        {
-          "category": "Taste of Italy",
-          "dish": "Penne Carbonara",
-          "description": "mit Rahmsauce, Speck und Reibkäse",
-          "price": "CHF 15.90",
-          "tags": []
-        },
-        {
-          "category": "Chef’s Choice",
-          "dish": "Rinds-Paillard",
-          "description": "mit Rosmarin-Jus, mediterrane Gnocchi und Ratatouille",
-          "price": "CHF 26.90",
-          "tags": []
-        }
-      ]
-    },
     "Di": {
       "date": "2026-12-15",
       "entries": [
@@ -406,6 +362,46 @@
           "description": "Pommes Frites und Rüebli",
           "price": "CHF 20.90",
           "tags": []
+        }
+      ]
+    },
+    "Mo": {
+      "date": "2026-12-21",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Poulet Geschnetzeltes",
+          "description": "mit Champignonrahmsauce, frittierte Kartoffeln und Karotten",
+          "price": "CHF 18.90",
+          "tags": []
+        },
+        {
+          "category": "Healthy Choice",
+          "dish": "Chili sin Carne",
+          "description": "mit Pflanzen Hack, Trockenreis und Texmex Gemüse",
+          "price": "CHF 3.90",
+          "tags": [
+            "Vegan",
+            "Laktosefrei"
+          ]
+        },
+        {
+          "category": "Free Choice",
+          "dish": "Enten-Geschnetzeltes mit Satay-Sauce",
+          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+          "price": "CHF 3.90",
+          "tags": [
+            "Laktosefrei"
+          ]
+        },
+        {
+          "category": "Taste of Italy",
+          "dish": "Pasta Verdura",
+          "description": "Fusilli mit Rahmsauce, Zucchetti Cherrytomaten, Frühlingszwiebel und Pinienkerne",
+          "price": "CHF 15.90",
+          "tags": [
+            "Vegetarisch"
+          ]
         }
       ]
     }
