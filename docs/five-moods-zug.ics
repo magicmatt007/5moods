@@ -4,24 +4,9 @@ PRODID:-//Five Moods Menu//Five Moods (Siemens\, Zug)//DE
 X-WR-CALNAME:Mittagsmenu Five Moods (Siemens, Zug)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
-DTSTART:20261216T113000
-DTEND:20261216T130000
-DTSTAMP:20261216T050901Z
-UID:five-moods-zug-2026-12-16-f209effae46a@5moods
-DESCRIPTION:DAILY'S\n-------\nWeihnachts Menü\nKalbs Nierstück mit Morch
- el-Sauce\, Tagliatelle und Bohnen\nCHF 15.90\n\n\nHEALTHY CHOICE\n-------
- -------\nWeihnachts Menü\nKalbs Nierstück mit Morchel-Sauce\, Tagliatell
- e und Bohnen\nCHF 15.90\n\n\nFREE CHOICE\n-----------\nWinterbuffet\nMit 
- Beilagen vom Free Choice- und Salatbuffet   pro 100g\nCHF 3.90\n\n\nCHEF
- ’S CHOICE\n-------------\nWeihnachtsmenü\nServiettenknödel mit Pilzrag
- out\, Hollandaise Schaum und Micro Greens\nCHF 15.90\n(Vegetarisch)
-LOCATION:Five Moods (Siemens\, Zug)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261217T113000
 DTEND:20261217T130000
-DTSTAMP:20261216T050901Z
+DTSTAMP:20261217T050906Z
 UID:five-moods-zug-2026-12-17-500b71d8d095@5moods
 DESCRIPTION:DAILY'S\n-------\nGemüse Nuggets\nSweet-Chili-Sauce\, Gebrate
  nen Nudeln\, und Wokgemüse mit Sprossen\nCHF 15.90\n(Vegetarisch)\n\n\nH
@@ -39,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261218T113000
 DTEND:20261218T130000
-DTSTAMP:20261216T050901Z
+DTSTAMP:20261217T050906Z
 UID:five-moods-zug-2026-12-18-65f4130423a5@5moods
 DESCRIPTION:DAILY'S\n-------\nPasta-Plausch\nmit drei verschiedenen Saucen
  \, Salsicciasauce\, Tomatensauce und Kräuter-Rahmsauce\, Reibkäse und ei
@@ -56,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261221T113000
 DTEND:20261221T130000
-DTSTAMP:20261216T050901Z
+DTSTAMP:20261217T050906Z
 UID:five-moods-zug-2026-12-21-974edad3fd28@5moods
 DESCRIPTION:DAILY'S\n-------\nPoulet Geschnetzeltes\nmit Champignonrahmsau
  ce\, frittierte Kartoffeln und Karotten\nCHF 18.90\n\n\nHEALTHY CHOICE\n-
@@ -72,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261222T113000
 DTEND:20261222T130000
-DTSTAMP:20261216T050901Z
+DTSTAMP:20261217T050906Z
 UID:five-moods-zug-2026-12-22-c335a8bd6176@5moods
 DESCRIPTION:DAILY'S\n-------\nGemüse Nuggets\nmit Avocado Dip\, Kreolisch
  em-Reis und Peperonigemüse\nCHF 16.90\n(Vegetarisch)\n\n\nHEALTHY CHOICE
@@ -81,6 +66,21 @@ DESCRIPTION:DAILY'S\n-------\nGemüse Nuggets\nmit Avocado Dip\, Kreolisch
   Buffet\nmit Beilagen vom Free Choice- und Salatbuffet.    pro 100g\nCHF 
  3.90\n(Glutenfrei\, Laktosefrei)\n\n\nTASTE OF ITALY\n--------------\nPenn
  e Diavolo\nMit Tomatensauce\, pikanter Salami  und Peperoncini\nCHF 15.90
+LOCATION:Five Moods (Siemens\, Zug)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
+DTSTART:20261223T113000
+DTEND:20261223T130000
+DTSTAMP:20261217T050906Z
+UID:five-moods-zug-2026-12-23-87445135dc5d@5moods
+DESCRIPTION:DAILY'S\n-------\nKebabteller\nmit Tzatziki\, Pommes Frites  u
+ nd Menüsalat\nCHF 19.90\n\n\nHEALTHY CHOICE\n--------------\nFalafelschn
+ itzel\nJoghurt Dip\, Gemüse Couscous und Sumac Peperoni\nCHF 3.90\n(Vege
+ tarisch)\n\n\nFREE CHOICE\n-----------\nChicken Nuggets\nmit Beilagen vom 
+ Free Choice- und Salatbuffet.    pro 100g\nCHF 3.90\n\n\nTASTE OF ITALY\n
+ --------------\nPasta Puttanesca\nmit Tomatensauce\,  Thunfisch\, Peperoni
+   und Oliven\nCHF 15.90\n(Laktosefrei)
 LOCATION:Five Moods (Siemens\, Zug)
 END:VEVENT
 END:VCALENDAR
