@@ -1,57 +1,12 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-17T05:09:06+00:00",
+  "updated_utc": "2026-12-18T05:09:02+00:00",
   "days": {
-    "2026-12-17": [
-      {
-        "category": "Daily's",
-        "dish": "Gemüse Nuggets",
-        "description": "Sweet-Chili-Sauce, Gebratenen Nudeln, und Wokgemüse mit Sprossen",
-        "price": "CHF 15.90",
-        "tags": [
-          "Vegetarisch"
-        ]
-      },
-      {
-        "category": "Healthy Choice",
-        "dish": "Linsen-Quinoa-Joghurt Balls",
-        "description": "mit Kräuter Dip, Dinkelkörner, Okra und Mischgemüse  Pro 100g",
-        "price": "CHF 3.90",
-        "tags": [
-          "Vegetarisch"
-        ]
-      },
-      {
-        "category": "Free Choice",
-        "dish": "Schweins Geschnetzeltes",
-        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-        "price": "CHF 3.90",
-        "tags": []
-      },
-      {
-        "category": "Taste of Italy",
-        "dish": "Pasta Natale",
-        "description": "mit Schinken, Tomatensauce, Erbsen und Kräutern",
-        "price": "CHF 16.50",
-        "tags": []
-      },
-      {
-        "category": "Chef’s Choice",
-        "dish": "Raclette Classic",
-        "description": "mit Kartoffeln und Essiggemüse",
-        "price": "CHF 17.90",
-        "tags": [
-          "Vegetarisch",
-          "Glutenfrei",
-          "Laktosefrei"
-        ]
-      }
-    ],
     "2026-12-18": [
       {
         "category": "Daily's",
         "dish": "Pasta-Plausch",
-        "description": "mit drei verschiedenen Saucen, Salsicciasauce, Tomatensauce und Kräuter-Rahmsauce, Reibkäse und ein Menü-Salat",
+        "description": "mit drei verschiedenen Saucen, Bolognese-Sauce, Tomatensauce und Kräuter-Rahmsauce, Reibkäse und ein Menü-Salat",
         "price": "CHF 15.90",
         "tags": []
       },
@@ -127,19 +82,19 @@
     "2026-12-22": [
       {
         "category": "Daily's",
-        "dish": "Gemüse Nuggets",
-        "description": "mit Avocado Dip, Kreolischem-Reis und Peperonigemüse",
-        "price": "CHF 16.90",
-        "tags": [
-          "Vegetarisch"
-        ]
+        "dish": "Lachssteak",
+        "description": "mit Limonensauce, Gebackene Kartoffeln und Lauch-Peperonigemüse",
+        "price": "CHF 19.90",
+        "tags": []
       },
       {
         "category": "Healthy Choice",
-        "dish": "Lachssteak",
-        "description": "mit Limonensauce, Gebackene Kartoffeln und Lauch-Peperonigemüse",
+        "dish": "Gemüse Nuggets",
+        "description": "mit Avocado Dip, Kreolischem-Reis und Peperonigemüse",
         "price": "CHF 3.90",
-        "tags": []
+        "tags": [
+          "Vegetarisch"
+        ]
       },
       {
         "category": "Free Choice",
@@ -195,61 +150,13 @@
     ]
   },
   "by_weekday": {
-    "Do": {
-      "date": "2026-12-17",
-      "entries": [
-        {
-          "category": "Daily's",
-          "dish": "Gemüse Nuggets",
-          "description": "Sweet-Chili-Sauce, Gebratenen Nudeln, und Wokgemüse mit Sprossen",
-          "price": "CHF 15.90",
-          "tags": [
-            "Vegetarisch"
-          ]
-        },
-        {
-          "category": "Healthy Choice",
-          "dish": "Linsen-Quinoa-Joghurt Balls",
-          "description": "mit Kräuter Dip, Dinkelkörner, Okra und Mischgemüse  Pro 100g",
-          "price": "CHF 3.90",
-          "tags": [
-            "Vegetarisch"
-          ]
-        },
-        {
-          "category": "Free Choice",
-          "dish": "Schweins Geschnetzeltes",
-          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-          "price": "CHF 3.90",
-          "tags": []
-        },
-        {
-          "category": "Taste of Italy",
-          "dish": "Pasta Natale",
-          "description": "mit Schinken, Tomatensauce, Erbsen und Kräutern",
-          "price": "CHF 16.50",
-          "tags": []
-        },
-        {
-          "category": "Chef’s Choice",
-          "dish": "Raclette Classic",
-          "description": "mit Kartoffeln und Essiggemüse",
-          "price": "CHF 17.90",
-          "tags": [
-            "Vegetarisch",
-            "Glutenfrei",
-            "Laktosefrei"
-          ]
-        }
-      ]
-    },
     "Fr": {
       "date": "2026-12-18",
       "entries": [
         {
           "category": "Daily's",
           "dish": "Pasta-Plausch",
-          "description": "mit drei verschiedenen Saucen, Salsicciasauce, Tomatensauce und Kräuter-Rahmsauce, Reibkäse und ein Menü-Salat",
+          "description": "mit drei verschiedenen Saucen, Bolognese-Sauce, Tomatensauce und Kräuter-Rahmsauce, Reibkäse und ein Menü-Salat",
           "price": "CHF 15.90",
           "tags": []
         },
@@ -331,19 +238,19 @@
       "entries": [
         {
           "category": "Daily's",
-          "dish": "Gemüse Nuggets",
-          "description": "mit Avocado Dip, Kreolischem-Reis und Peperonigemüse",
-          "price": "CHF 16.90",
-          "tags": [
-            "Vegetarisch"
-          ]
+          "dish": "Lachssteak",
+          "description": "mit Limonensauce, Gebackene Kartoffeln und Lauch-Peperonigemüse",
+          "price": "CHF 19.90",
+          "tags": []
         },
         {
           "category": "Healthy Choice",
-          "dish": "Lachssteak",
-          "description": "mit Limonensauce, Gebackene Kartoffeln und Lauch-Peperonigemüse",
+          "dish": "Gemüse Nuggets",
+          "description": "mit Avocado Dip, Kreolischem-Reis und Peperonigemüse",
           "price": "CHF 3.90",
-          "tags": []
+          "tags": [
+            "Vegetarisch"
+          ]
         },
         {
           "category": "Free Choice",
