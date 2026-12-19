@@ -4,26 +4,9 @@ PRODID:-//Five Moods Menu//Five Moods (Siemens\, Zug)//DE
 X-WR-CALNAME:Mittagsmenu Five Moods (Siemens, Zug)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
-DTSTART:20261218T113000
-DTEND:20261218T130000
-DTSTAMP:20261218T050902Z
-UID:five-moods-zug-2026-12-18-1c468cb6c21f@5moods
-DESCRIPTION:DAILY'S\n-------\nPasta-Plausch\nmit drei verschiedenen Saucen
- \, Bolognese-Sauce\, Tomatensauce und Kräuter-Rahmsauce\, Reibkäse und e
- in Menü-Salat\nCHF 15.90\n\n\nHEALTHY CHOICE\n--------------\nGemüsebuf
- fet\nim Free Choice inkludiert  Pro 100g\nCHF 3.90\n(Vegan\, Laktosefrei)
- \n\n\nFREE CHOICE\n-----------\nSeelachsfilet Müllerin Art\nmit Beilagen 
- vom Free Choice- und Salatbuffet.    pro 100g\nCHF 3.90\n\n\nTASTE OF ITA
- LY\n--------------\nPizza & Pasta\nImmer von Montag bis Donnerstag\nCHF 0
- .00\n\n\nCHEF’S CHOICE\n-------------\nPoulet Cordon-Bleu\nPommes Frites
-  und Rüebli\nCHF 20.90
-LOCATION:Five Moods (Siemens\, Zug)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261221T113000
 DTEND:20261221T130000
-DTSTAMP:20261218T050902Z
+DTSTAMP:20261219T050853Z
 UID:five-moods-zug-2026-12-21-974edad3fd28@5moods
 DESCRIPTION:DAILY'S\n-------\nPoulet Geschnetzeltes\nmit Champignonrahmsau
  ce\, frittierte Kartoffeln und Karotten\nCHF 18.90\n\n\nHEALTHY CHOICE\n-
@@ -39,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261222T113000
 DTEND:20261222T130000
-DTSTAMP:20261218T050902Z
+DTSTAMP:20261219T050853Z
 UID:five-moods-zug-2026-12-22-dcf82fd1c421@5moods
 DESCRIPTION:DAILY'S\n-------\nLachssteak\nmit Limonensauce\, Gebackene Kar
  toffeln und Lauch-Peperonigemüse\nCHF 19.90\n\n\nHEALTHY CHOICE\n-------
@@ -54,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261223T113000
 DTEND:20261223T130000
-DTSTAMP:20261218T050902Z
+DTSTAMP:20261219T050853Z
 UID:five-moods-zug-2026-12-23-87445135dc5d@5moods
 DESCRIPTION:DAILY'S\n-------\nKebabteller\nmit Tzatziki\, Pommes Frites  u
  nd Menüsalat\nCHF 19.90\n\n\nHEALTHY CHOICE\n--------------\nFalafelschn
