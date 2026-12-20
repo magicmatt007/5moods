@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261221T113000
 DTEND:20261221T130000
-DTSTAMP:20261219T050853Z
+DTSTAMP:20261220T050830Z
 UID:five-moods-zug-2026-12-21-974edad3fd28@5moods
 DESCRIPTION:DAILY'S\n-------\nPoulet Geschnetzeltes\nmit Champignonrahmsau
  ce\, frittierte Kartoffeln und Karotten\nCHF 18.90\n\n\nHEALTHY CHOICE\n-
@@ -22,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261222T113000
 DTEND:20261222T130000
-DTSTAMP:20261219T050853Z
+DTSTAMP:20261220T050830Z
 UID:five-moods-zug-2026-12-22-dcf82fd1c421@5moods
 DESCRIPTION:DAILY'S\n-------\nLachssteak\nmit Limonensauce\, Gebackene Kar
  toffeln und Lauch-Peperonigemüse\nCHF 19.90\n\n\nHEALTHY CHOICE\n-------
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261223T113000
 DTEND:20261223T130000
-DTSTAMP:20261219T050853Z
+DTSTAMP:20261220T050830Z
 UID:five-moods-zug-2026-12-23-87445135dc5d@5moods
 DESCRIPTION:DAILY'S\n-------\nKebabteller\nmit Tzatziki\, Pommes Frites  u
  nd Menüsalat\nCHF 19.90\n\n\nHEALTHY CHOICE\n--------------\nFalafelschn
