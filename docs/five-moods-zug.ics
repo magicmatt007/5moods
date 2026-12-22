@@ -4,40 +4,24 @@ PRODID:-//Five Moods Menu//Five Moods (Siemens\, Zug)//DE
 X-WR-CALNAME:Mittagsmenu Five Moods (Siemens, Zug)
 BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
-DTSTART:20261221T113000
-DTEND:20261221T130000
-DTSTAMP:20261221T051032Z
-UID:five-moods-zug-2026-12-21-974edad3fd28@5moods
-DESCRIPTION:DAILY'S\n-------\nPoulet Geschnetzeltes\nmit Champignonrahmsau
- ce\, frittierte Kartoffeln und Karotten\nCHF 18.90\n\n\nHEALTHY CHOICE\n-
- -------------\nChili sin Carne\nmit Pflanzen Hack\, Trockenreis und Texmex
-  Gemüse\nCHF 3.90\n(Vegan\, Laktosefrei)\n\n\nFREE CHOICE\n-----------\n
- Enten-Geschnetzeltes mit Satay-Sauce\nmit Beilagen vom Free Choice- und Sa
- latbuffet.    pro 100g\nCHF 3.90\n(Laktosefrei)\n\n\nTASTE OF ITALY\n----
- ----------\nPasta Verdura\nFusilli mit Rahmsauce\, Zucchetti Cherrytomaten
- \, Frühlingszwiebel und Pinienkerne\nCHF 15.90\n(Vegetarisch)
-LOCATION:Five Moods (Siemens\, Zug)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261222T113000
 DTEND:20261222T130000
-DTSTAMP:20261221T051032Z
-UID:five-moods-zug-2026-12-22-dcf82fd1c421@5moods
+DTSTAMP:20261222T050951Z
+UID:five-moods-zug-2026-12-22-84dbb54ced34@5moods
 DESCRIPTION:DAILY'S\n-------\nLachssteak\nmit Limonensauce\, Gebackene Kar
  toffeln und Lauch-Peperonigemüse\nCHF 19.90\n\n\nHEALTHY CHOICE\n-------
- -------\nGemüse Nuggets\nmit Avocado Dip\, Kreolischem-Reis und Peperonig
- emüse\nCHF 3.90\n(Vegetarisch)\n\n\nFREE CHOICE\n-----------\nGrillwurst
-  Buffet\nmit Beilagen vom Free Choice- und Salatbuffet.    pro 100g\nCHF 
- 3.90\n(Glutenfrei\, Laktosefrei)\n\n\nTASTE OF ITALY\n--------------\nPenn
- e Diavolo\nMit Tomatensauce\, pikanter Salami  und Peperoncini\nCHF 15.90
+ -------\nGemüse Bites\nmit Avocado Dip\, Kreolischem-Reis und Peperonigem
+ üse\nCHF 3.90\n(Vegetarisch)\n\n\nFREE CHOICE\n-----------\nGrillwurst B
+ uffet\nmit Beilagen vom Free Choice- und Salatbuffet.    pro 100g\nCHF 3.
+ 90\n(Glutenfrei\, Laktosefrei)\n\n\nTASTE OF ITALY\n--------------\nPenne 
+ Diavolo\nMit Tomatensauce\, pikanter Salami  und Peperoncini\nCHF 15.90
 LOCATION:Five Moods (Siemens\, Zug)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20261223T113000
 DTEND:20261223T130000
-DTSTAMP:20261221T051032Z
+DTSTAMP:20261222T050951Z
 UID:five-moods-zug-2026-12-23-87445135dc5d@5moods
 DESCRIPTION:DAILY'S\n-------\nKebabteller\nmit Tzatziki\, Pommes Frites  u
  nd Menüsalat\nCHF 19.90\n\n\nHEALTHY CHOICE\n--------------\nFalafelschn
