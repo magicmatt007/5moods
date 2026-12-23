@@ -1,42 +1,7 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-22T05:09:51+00:00",
+  "updated_utc": "2026-12-23T05:10:46+00:00",
   "days": {
-    "2026-12-22": [
-      {
-        "category": "Daily's",
-        "dish": "Lachssteak",
-        "description": "mit Limonensauce, Gebackene Kartoffeln und Lauch-Peperonigemüse",
-        "price": "CHF 19.90",
-        "tags": []
-      },
-      {
-        "category": "Healthy Choice",
-        "dish": "Gemüse Bites",
-        "description": "mit Avocado Dip, Kreolischem-Reis und Peperonigemüse",
-        "price": "CHF 3.90",
-        "tags": [
-          "Vegetarisch"
-        ]
-      },
-      {
-        "category": "Free Choice",
-        "dish": "Grillwurst Buffet",
-        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-        "price": "CHF 3.90",
-        "tags": [
-          "Glutenfrei",
-          "Laktosefrei"
-        ]
-      },
-      {
-        "category": "Taste of Italy",
-        "dish": "Penne Diavolo",
-        "description": "Mit Tomatensauce, pikanter Salami  und Peperoncini",
-        "price": "CHF 15.90",
-        "tags": []
-      }
-    ],
     "2026-12-23": [
       {
         "category": "Daily's",
@@ -73,44 +38,6 @@
     ]
   },
   "by_weekday": {
-    "Di": {
-      "date": "2026-12-22",
-      "entries": [
-        {
-          "category": "Daily's",
-          "dish": "Lachssteak",
-          "description": "mit Limonensauce, Gebackene Kartoffeln und Lauch-Peperonigemüse",
-          "price": "CHF 19.90",
-          "tags": []
-        },
-        {
-          "category": "Healthy Choice",
-          "dish": "Gemüse Bites",
-          "description": "mit Avocado Dip, Kreolischem-Reis und Peperonigemüse",
-          "price": "CHF 3.90",
-          "tags": [
-            "Vegetarisch"
-          ]
-        },
-        {
-          "category": "Free Choice",
-          "dish": "Grillwurst Buffet",
-          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
-          "price": "CHF 3.90",
-          "tags": [
-            "Glutenfrei",
-            "Laktosefrei"
-          ]
-        },
-        {
-          "category": "Taste of Italy",
-          "dish": "Penne Diavolo",
-          "description": "Mit Tomatensauce, pikanter Salami  und Peperoncini",
-          "price": "CHF 15.90",
-          "tags": []
-        }
-      ]
-    },
     "Mi": {
       "date": "2026-12-23",
       "entries": [
