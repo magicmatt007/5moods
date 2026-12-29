@@ -1,19 +1,21 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-23T05:10:46+00:00",
+  "updated_utc": "2026-12-29T05:14:05+00:00",
   "days": {
-    "2026-12-23": [
+    "2027-01-04": [
       {
         "category": "Daily's",
-        "dish": "Kebabteller",
-        "description": "mit Tzatziki, Pommes Frites  und Menüsalat",
-        "price": "CHF 19.90",
-        "tags": []
+        "dish": "Chicken Nuggets",
+        "description": "Pommes Frites, Grillgemüse",
+        "price": "CHF 17.50",
+        "tags": [
+          "Laktosefrei"
+        ]
       },
       {
         "category": "Healthy Choice",
-        "dish": "Falafelschnitzel",
-        "description": "Joghurt Dip, Gemüse Couscous und Sumac Peperoni",
+        "dish": "Gemüse-Schnitzel",
+        "description": "mit Kräuter-Chili-Dip, Gemüse-Cous-Cous und Zucchetti-Pfanne",
         "price": "CHF 3.90",
         "tags": [
           "Vegetarisch"
@@ -21,37 +23,40 @@
       },
       {
         "category": "Free Choice",
-        "dish": "Chicken Nuggets",
+        "dish": "Chili-Hühnchen",
         "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
         "price": "CHF 3.90",
-        "tags": []
+        "tags": [
+          "Glutenfrei",
+          "Laktosefrei"
+        ]
       },
       {
         "category": "Taste of Italy",
-        "dish": "Pasta Puttanesca",
-        "description": "mit Tomatensauce,  Thunfisch, Peperoni  und Oliven",
+        "dish": "Ravioli Spinaci",
+        "description": "Pasta gefüllt mit Spinat und Ricotta, mit Kräuterrahmsauce Cherry Tomaten und Cicorino Rosso",
         "price": "CHF 15.90",
-        "tags": [
-          "Laktosefrei"
-        ]
+        "tags": []
       }
     ]
   },
   "by_weekday": {
-    "Mi": {
-      "date": "2026-12-23",
+    "Mo": {
+      "date": "2027-01-04",
       "entries": [
         {
           "category": "Daily's",
-          "dish": "Kebabteller",
-          "description": "mit Tzatziki, Pommes Frites  und Menüsalat",
-          "price": "CHF 19.90",
-          "tags": []
+          "dish": "Chicken Nuggets",
+          "description": "Pommes Frites, Grillgemüse",
+          "price": "CHF 17.50",
+          "tags": [
+            "Laktosefrei"
+          ]
         },
         {
           "category": "Healthy Choice",
-          "dish": "Falafelschnitzel",
-          "description": "Joghurt Dip, Gemüse Couscous und Sumac Peperoni",
+          "dish": "Gemüse-Schnitzel",
+          "description": "mit Kräuter-Chili-Dip, Gemüse-Cous-Cous und Zucchetti-Pfanne",
           "price": "CHF 3.90",
           "tags": [
             "Vegetarisch"
@@ -59,19 +64,20 @@
         },
         {
           "category": "Free Choice",
-          "dish": "Chicken Nuggets",
+          "dish": "Chili-Hühnchen",
           "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
           "price": "CHF 3.90",
-          "tags": []
+          "tags": [
+            "Glutenfrei",
+            "Laktosefrei"
+          ]
         },
         {
           "category": "Taste of Italy",
-          "dish": "Pasta Puttanesca",
-          "description": "mit Tomatensauce,  Thunfisch, Peperoni  und Oliven",
+          "dish": "Ravioli Spinaci",
+          "description": "Pasta gefüllt mit Spinat und Ricotta, mit Kräuterrahmsauce Cherry Tomaten und Cicorino Rosso",
           "price": "CHF 15.90",
-          "tags": [
-            "Laktosefrei"
-          ]
+          "tags": []
         }
       ]
     }
