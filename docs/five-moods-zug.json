@@ -1,6 +1,6 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-29T05:14:05+00:00",
+  "updated_utc": "2026-12-30T05:10:02+00:00",
   "days": {
     "2027-01-04": [
       {
@@ -36,6 +36,47 @@
         "dish": "Ravioli Spinaci",
         "description": "Pasta gefüllt mit Spinat und Ricotta, mit Kräuterrahmsauce Cherry Tomaten und Cicorino Rosso",
         "price": "CHF 15.90",
+        "tags": []
+      }
+    ],
+    "2027-01-05": [
+      {
+        "category": "Daily's",
+        "dish": "Älplermagronen",
+        "description": "mit Speck, Röstzweibeln, Apfelmus und Reibkäse",
+        "price": "CHF 15.90",
+        "tags": []
+      },
+      {
+        "category": "Healthy Choice",
+        "dish": "Linsen-Quinoa-Joghurt Bällchen",
+        "description": "mit Kräuter Dip,  Süsskartoffeln, Okra und Mischgemüse  Pro 100g",
+        "price": "CHF 3.90",
+        "tags": [
+          "Vegetarisch"
+        ]
+      },
+      {
+        "category": "Free Choice",
+        "dish": "Ratsherrenschinken",
+        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+        "price": "CHF 3.90",
+        "tags": [
+          "Glutenfrei"
+        ]
+      },
+      {
+        "category": "Taste of Italy",
+        "dish": "Pizza Prosciutto e Funghi",
+        "description": "mit Tomatensauce, Mozzarella, Schinken und Champignons",
+        "price": "CHF 21.90",
+        "tags": []
+      },
+      {
+        "category": "Chef’s Choice",
+        "dish": "Ossobuco Gremolata",
+        "description": "Geschmorte Kalbshaxe mit Gremolata Garnitur, Risotto Milanese und Peperonata",
+        "price": "CHF 23.90",
         "tags": []
       }
     ]
@@ -77,6 +118,50 @@
           "dish": "Ravioli Spinaci",
           "description": "Pasta gefüllt mit Spinat und Ricotta, mit Kräuterrahmsauce Cherry Tomaten und Cicorino Rosso",
           "price": "CHF 15.90",
+          "tags": []
+        }
+      ]
+    },
+    "Di": {
+      "date": "2027-01-05",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Älplermagronen",
+          "description": "mit Speck, Röstzweibeln, Apfelmus und Reibkäse",
+          "price": "CHF 15.90",
+          "tags": []
+        },
+        {
+          "category": "Healthy Choice",
+          "dish": "Linsen-Quinoa-Joghurt Bällchen",
+          "description": "mit Kräuter Dip,  Süsskartoffeln, Okra und Mischgemüse  Pro 100g",
+          "price": "CHF 3.90",
+          "tags": [
+            "Vegetarisch"
+          ]
+        },
+        {
+          "category": "Free Choice",
+          "dish": "Ratsherrenschinken",
+          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+          "price": "CHF 3.90",
+          "tags": [
+            "Glutenfrei"
+          ]
+        },
+        {
+          "category": "Taste of Italy",
+          "dish": "Pizza Prosciutto e Funghi",
+          "description": "mit Tomatensauce, Mozzarella, Schinken und Champignons",
+          "price": "CHF 21.90",
+          "tags": []
+        },
+        {
+          "category": "Chef’s Choice",
+          "dish": "Ossobuco Gremolata",
+          "description": "Geschmorte Kalbshaxe mit Gremolata Garnitur, Risotto Milanese und Peperonata",
+          "price": "CHF 23.90",
           "tags": []
         }
       ]
