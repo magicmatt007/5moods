@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20270104T113000
 DTEND:20270104T130000
-DTSTAMP:20261230T051002Z
+DTSTAMP:20261231T050958Z
 UID:five-moods-zug-2027-01-04-44c53f5fea7f@5moods
 DESCRIPTION:DAILY'S\n-------\nChicken Nuggets\nPommes Frites\, Grillgemüs
  e\nCHF 17.50\n(Laktosefrei)\n\n\nHEALTHY CHOICE\n--------------\nGemüse-
@@ -22,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20270105T113000
 DTEND:20270105T130000
-DTSTAMP:20261230T051002Z
+DTSTAMP:20261231T050958Z
 UID:five-moods-zug-2027-01-05-e24ca5d5a333@5moods
 DESCRIPTION:DAILY'S\n-------\nÄlplermagronen\nmit Speck\, Röstzweibeln\,
   Apfelmus und Reibkäse\nCHF 15.90\n\n\nHEALTHY CHOICE\n--------------\nL
@@ -34,6 +34,24 @@ DESCRIPTION:DAILY'S\n-------\nÄlplermagronen\nmit Speck\, Röstzweibeln\,
  d Champignons\nCHF 21.90\n\n\nCHEF’S CHOICE\n-------------\nOssobuco Gr
  emolata\nGeschmorte Kalbshaxe mit Gremolata Garnitur\, Risotto Milanese un
  d Peperonata\nCHF 23.90
+LOCATION:Five Moods (Siemens\, Zug)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
+DTSTART:20270106T113000
+DTEND:20270106T130000
+DTSTAMP:20261231T050958Z
+UID:five-moods-zug-2027-01-06-fc0102269875@5moods
+DESCRIPTION:DAILY'S\n-------\nSchweinsschnitzel Wiener Art\nmit Pommes Fri
+ tes\, und glasierte Karotten\nCHF 17.50\n\n\nHEALTHY CHOICE\n------------
+ --\nPochierter Rotbarsch\nmit leichter Apfelsauce\, Dampfkartoffeln\, Spin
+ at und Karotten  Pro 100g\nCHF 3.90\n\n\nFREE CHOICE\n-----------\nRindsh
+ acksteak\nmit Beilagen vom Free Choice- und Salatbuffet.    pro 100g\nCHF
+  3.90\n(Laktosefrei)\n\n\nTASTE OF ITALY\n--------------\nVollkorn Penne
+ \nmit Federkohlpesto\, Kürbiskernen und gelben Randen\nCHF 15.90\n(Vegan
+ \, Laktosefrei)\n\n\nCHEF’S CHOICE\n-------------\nThe Preiselburger\nIP
+ -SUISSE Rinds Patty im Brioche Bun mit Honig-Senf Sauce\, Eisbergsalat\, B
+ rie\, gepickelter Kürbis und Preiselbeeren mit Pommes Frites\nCHF 23.50
 LOCATION:Five Moods (Siemens\, Zug)
 END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,6 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-30T05:10:02+00:00",
+  "updated_utc": "2026-12-31T05:09:58+00:00",
   "days": {
     "2027-01-04": [
       {
@@ -77,6 +77,48 @@
         "dish": "Ossobuco Gremolata",
         "description": "Geschmorte Kalbshaxe mit Gremolata Garnitur, Risotto Milanese und Peperonata",
         "price": "CHF 23.90",
+        "tags": []
+      }
+    ],
+    "2027-01-06": [
+      {
+        "category": "Daily's",
+        "dish": "Schweinsschnitzel Wiener Art",
+        "description": "mit Pommes Frites, und glasierte Karotten",
+        "price": "CHF 17.50",
+        "tags": []
+      },
+      {
+        "category": "Healthy Choice",
+        "dish": "Pochierter Rotbarsch",
+        "description": "mit leichter Apfelsauce, Dampfkartoffeln, Spinat und Karotten  Pro 100g",
+        "price": "CHF 3.90",
+        "tags": []
+      },
+      {
+        "category": "Free Choice",
+        "dish": "Rindshacksteak",
+        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+        "price": "CHF 3.90",
+        "tags": [
+          "Laktosefrei"
+        ]
+      },
+      {
+        "category": "Taste of Italy",
+        "dish": "Vollkorn Penne",
+        "description": "mit Federkohlpesto, Kürbiskernen und gelben Randen",
+        "price": "CHF 15.90",
+        "tags": [
+          "Vegan",
+          "Laktosefrei"
+        ]
+      },
+      {
+        "category": "Chef’s Choice",
+        "dish": "The Preiselburger",
+        "description": "IP-SUISSE Rinds Patty im Brioche Bun mit Honig-Senf Sauce, Eisbergsalat, Brie, gepickelter Kürbis und Preiselbeeren mit Pommes Frites",
+        "price": "CHF 23.50",
         "tags": []
       }
     ]
@@ -162,6 +204,51 @@
           "dish": "Ossobuco Gremolata",
           "description": "Geschmorte Kalbshaxe mit Gremolata Garnitur, Risotto Milanese und Peperonata",
           "price": "CHF 23.90",
+          "tags": []
+        }
+      ]
+    },
+    "Mi": {
+      "date": "2027-01-06",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Schweinsschnitzel Wiener Art",
+          "description": "mit Pommes Frites, und glasierte Karotten",
+          "price": "CHF 17.50",
+          "tags": []
+        },
+        {
+          "category": "Healthy Choice",
+          "dish": "Pochierter Rotbarsch",
+          "description": "mit leichter Apfelsauce, Dampfkartoffeln, Spinat und Karotten  Pro 100g",
+          "price": "CHF 3.90",
+          "tags": []
+        },
+        {
+          "category": "Free Choice",
+          "dish": "Rindshacksteak",
+          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+          "price": "CHF 3.90",
+          "tags": [
+            "Laktosefrei"
+          ]
+        },
+        {
+          "category": "Taste of Italy",
+          "dish": "Vollkorn Penne",
+          "description": "mit Federkohlpesto, Kürbiskernen und gelben Randen",
+          "price": "CHF 15.90",
+          "tags": [
+            "Vegan",
+            "Laktosefrei"
+          ]
+        },
+        {
+          "category": "Chef’s Choice",
+          "dish": "The Preiselburger",
+          "description": "IP-SUISSE Rinds Patty im Brioche Bun mit Honig-Senf Sauce, Eisbergsalat, Brie, gepickelter Kürbis und Preiselbeeren mit Pommes Frites",
+          "price": "CHF 23.50",
           "tags": []
         }
       ]
