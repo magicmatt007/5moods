@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20270104T113000
 DTEND:20270104T130000
-DTSTAMP:20261231T050958Z
+DTSTAMP:20270101T050957Z
 UID:five-moods-zug-2027-01-04-44c53f5fea7f@5moods
 DESCRIPTION:DAILY'S\n-------\nChicken Nuggets\nPommes Frites\, Grillgemüs
  e\nCHF 17.50\n(Laktosefrei)\n\n\nHEALTHY CHOICE\n--------------\nGemüse-
@@ -22,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20270105T113000
 DTEND:20270105T130000
-DTSTAMP:20261231T050958Z
+DTSTAMP:20270101T050957Z
 UID:five-moods-zug-2027-01-05-e24ca5d5a333@5moods
 DESCRIPTION:DAILY'S\n-------\nÄlplermagronen\nmit Speck\, Röstzweibeln\,
   Apfelmus und Reibkäse\nCHF 15.90\n\n\nHEALTHY CHOICE\n--------------\nL
@@ -40,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20270106T113000
 DTEND:20270106T130000
-DTSTAMP:20261231T050958Z
+DTSTAMP:20270101T050957Z
 UID:five-moods-zug-2027-01-06-fc0102269875@5moods
 DESCRIPTION:DAILY'S\n-------\nSchweinsschnitzel Wiener Art\nmit Pommes Fri
  tes\, und glasierte Karotten\nCHF 17.50\n\n\nHEALTHY CHOICE\n------------
@@ -52,6 +52,24 @@ DESCRIPTION:DAILY'S\n-------\nSchweinsschnitzel Wiener Art\nmit Pommes Fri
  \, Laktosefrei)\n\n\nCHEF’S CHOICE\n-------------\nThe Preiselburger\nIP
  -SUISSE Rinds Patty im Brioche Bun mit Honig-Senf Sauce\, Eisbergsalat\, B
  rie\, gepickelter Kürbis und Preiselbeeren mit Pommes Frites\nCHF 23.50
+LOCATION:Five Moods (Siemens\, Zug)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
+DTSTART:20270107T113000
+DTEND:20270107T130000
+DTSTAMP:20270101T050957Z
+UID:five-moods-zug-2027-01-07-da0ded2246aa@5moods
+DESCRIPTION:DAILY'S\n-------\nRinds Hackfleischkugeln\nmit Peperoni-Champi
+ gnonsauce\, Bratkartoffeln\, und Blumenkohl mit Ei\nCHF 15.90\n\n\nHEALTH
+ Y CHOICE\n--------------\nTruten Piccata\nmit Tomatensauce\, Vollkorn- Pen
+ ne\, Peperoni und Maisgemüse  Pro 100g\nCHF 3.90\n\n\nFREE CHOICE\n-----
+ ------\nPalak Paneer\nmit Beilagen vom Free Choice- und Salatbuffet.    pr
+ o 100g\nCHF 3.90\n(Vegetarisch)\n\n\nTASTE OF ITALY\n--------------\nPizz
+ a Argentina\nmit Tomatensauce\, Mozzarella\, Rindsstreifen und Kräuterbut
+ ter\nCHF 21.90\n\n\nCHEF’S CHOICE\n-------------\nRaclette Classic\nmit
+  Kartoffeln und Essiggemüse\nCHF 17.90\n(Vegetarisch\, Glutenfrei\, Lakt
+ osefrei)
 LOCATION:Five Moods (Siemens\, Zug)
 END:VEVENT
 END:VCALENDAR

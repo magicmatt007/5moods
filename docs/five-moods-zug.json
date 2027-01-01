@@ -1,6 +1,6 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2026-12-31T05:09:58+00:00",
+  "updated_utc": "2027-01-01T05:09:57+00:00",
   "days": {
     "2027-01-04": [
       {
@@ -120,6 +120,49 @@
         "description": "IP-SUISSE Rinds Patty im Brioche Bun mit Honig-Senf Sauce, Eisbergsalat, Brie, gepickelter Kürbis und Preiselbeeren mit Pommes Frites",
         "price": "CHF 23.50",
         "tags": []
+      }
+    ],
+    "2027-01-07": [
+      {
+        "category": "Daily's",
+        "dish": "Rinds Hackfleischkugeln",
+        "description": "mit Peperoni-Champignonsauce, Bratkartoffeln, und Blumenkohl mit Ei",
+        "price": "CHF 15.90",
+        "tags": []
+      },
+      {
+        "category": "Healthy Choice",
+        "dish": "Truten Piccata",
+        "description": "mit Tomatensauce, Vollkorn- Penne, Peperoni und Maisgemüse  Pro 100g",
+        "price": "CHF 3.90",
+        "tags": []
+      },
+      {
+        "category": "Free Choice",
+        "dish": "Palak Paneer",
+        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+        "price": "CHF 3.90",
+        "tags": [
+          "Vegetarisch"
+        ]
+      },
+      {
+        "category": "Taste of Italy",
+        "dish": "Pizza Argentina",
+        "description": "mit Tomatensauce, Mozzarella, Rindsstreifen und Kräuterbutter",
+        "price": "CHF 21.90",
+        "tags": []
+      },
+      {
+        "category": "Chef’s Choice",
+        "dish": "Raclette Classic",
+        "description": "mit Kartoffeln und Essiggemüse",
+        "price": "CHF 17.90",
+        "tags": [
+          "Vegetarisch",
+          "Glutenfrei",
+          "Laktosefrei"
+        ]
       }
     ]
   },
@@ -250,6 +293,52 @@
           "description": "IP-SUISSE Rinds Patty im Brioche Bun mit Honig-Senf Sauce, Eisbergsalat, Brie, gepickelter Kürbis und Preiselbeeren mit Pommes Frites",
           "price": "CHF 23.50",
           "tags": []
+        }
+      ]
+    },
+    "Do": {
+      "date": "2027-01-07",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Rinds Hackfleischkugeln",
+          "description": "mit Peperoni-Champignonsauce, Bratkartoffeln, und Blumenkohl mit Ei",
+          "price": "CHF 15.90",
+          "tags": []
+        },
+        {
+          "category": "Healthy Choice",
+          "dish": "Truten Piccata",
+          "description": "mit Tomatensauce, Vollkorn- Penne, Peperoni und Maisgemüse  Pro 100g",
+          "price": "CHF 3.90",
+          "tags": []
+        },
+        {
+          "category": "Free Choice",
+          "dish": "Palak Paneer",
+          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+          "price": "CHF 3.90",
+          "tags": [
+            "Vegetarisch"
+          ]
+        },
+        {
+          "category": "Taste of Italy",
+          "dish": "Pizza Argentina",
+          "description": "mit Tomatensauce, Mozzarella, Rindsstreifen und Kräuterbutter",
+          "price": "CHF 21.90",
+          "tags": []
+        },
+        {
+          "category": "Chef’s Choice",
+          "dish": "Raclette Classic",
+          "description": "mit Kartoffeln und Essiggemüse",
+          "price": "CHF 17.90",
+          "tags": [
+            "Vegetarisch",
+            "Glutenfrei",
+            "Laktosefrei"
+          ]
         }
       ]
     }
