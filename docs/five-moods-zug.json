@@ -1,6 +1,6 @@
 {
   "restaurant": "Five Moods (Siemens, Zug)",
-  "updated_utc": "2027-01-01T05:09:57+00:00",
+  "updated_utc": "2027-01-02T11:58:52+00:00",
   "days": {
     "2027-01-04": [
       {
@@ -161,6 +161,52 @@
         "tags": [
           "Vegetarisch",
           "Glutenfrei",
+          "Laktosefrei"
+        ]
+      }
+    ],
+    "2027-01-08": [
+      {
+        "category": "Daily's",
+        "dish": "Jumbo Fischstäbchen",
+        "description": "mit Tataresauce, Kräuterreis und Blattspinat",
+        "price": "CHF 15.90",
+        "tags": []
+      },
+      {
+        "category": "Healthy Choice",
+        "dish": "Gemüsebuffet",
+        "description": "im Free Choice inkludiert  Pro 100g",
+        "price": "CHF 3.90",
+        "tags": [
+          "Vegan",
+          "Laktosefrei"
+        ]
+      },
+      {
+        "category": "Free Choice",
+        "dish": "Schweins Gyros",
+        "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+        "price": "CHF 3.90",
+        "tags": [
+          "Glutenfrei",
+          "Laktosefrei"
+        ]
+      },
+      {
+        "category": "Taste of Italy",
+        "dish": "Pizza & Pasta",
+        "description": "Immer von Montag bis Donnerstag",
+        "price": "CHF 0.00",
+        "tags": []
+      },
+      {
+        "category": "Chef’s Choice",
+        "dish": "Vegetarische Frühlingsrollen",
+        "description": "Sweet Chili Sauce, Gebratener Reis, Kimchigemüse",
+        "price": "CHF 16.50",
+        "tags": [
+          "Vegetarisch",
           "Laktosefrei"
         ]
       }
@@ -337,6 +383,55 @@
           "tags": [
             "Vegetarisch",
             "Glutenfrei",
+            "Laktosefrei"
+          ]
+        }
+      ]
+    },
+    "Fr": {
+      "date": "2027-01-08",
+      "entries": [
+        {
+          "category": "Daily's",
+          "dish": "Jumbo Fischstäbchen",
+          "description": "mit Tataresauce, Kräuterreis und Blattspinat",
+          "price": "CHF 15.90",
+          "tags": []
+        },
+        {
+          "category": "Healthy Choice",
+          "dish": "Gemüsebuffet",
+          "description": "im Free Choice inkludiert  Pro 100g",
+          "price": "CHF 3.90",
+          "tags": [
+            "Vegan",
+            "Laktosefrei"
+          ]
+        },
+        {
+          "category": "Free Choice",
+          "dish": "Schweins Gyros",
+          "description": "mit Beilagen vom Free Choice- und Salatbuffet.    pro 100g",
+          "price": "CHF 3.90",
+          "tags": [
+            "Glutenfrei",
+            "Laktosefrei"
+          ]
+        },
+        {
+          "category": "Taste of Italy",
+          "dish": "Pizza & Pasta",
+          "description": "Immer von Montag bis Donnerstag",
+          "price": "CHF 0.00",
+          "tags": []
+        },
+        {
+          "category": "Chef’s Choice",
+          "dish": "Vegetarische Frühlingsrollen",
+          "description": "Sweet Chili Sauce, Gebratener Reis, Kimchigemüse",
+          "price": "CHF 16.50",
+          "tags": [
+            "Vegetarisch",
             "Laktosefrei"
           ]
         }

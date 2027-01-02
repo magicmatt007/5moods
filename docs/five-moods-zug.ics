@@ -6,7 +6,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20270104T113000
 DTEND:20270104T130000
-DTSTAMP:20270101T050957Z
+DTSTAMP:20270102T115852Z
 UID:five-moods-zug-2027-01-04-44c53f5fea7f@5moods
 DESCRIPTION:DAILY'S\n-------\nChicken Nuggets\nPommes Frites\, Grillgemüs
  e\nCHF 17.50\n(Laktosefrei)\n\n\nHEALTHY CHOICE\n--------------\nGemüse-
@@ -22,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20270105T113000
 DTEND:20270105T130000
-DTSTAMP:20270101T050957Z
+DTSTAMP:20270102T115852Z
 UID:five-moods-zug-2027-01-05-e24ca5d5a333@5moods
 DESCRIPTION:DAILY'S\n-------\nÄlplermagronen\nmit Speck\, Röstzweibeln\,
   Apfelmus und Reibkäse\nCHF 15.90\n\n\nHEALTHY CHOICE\n--------------\nL
@@ -40,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20270106T113000
 DTEND:20270106T130000
-DTSTAMP:20270101T050957Z
+DTSTAMP:20270102T115852Z
 UID:five-moods-zug-2027-01-06-fc0102269875@5moods
 DESCRIPTION:DAILY'S\n-------\nSchweinsschnitzel Wiener Art\nmit Pommes Fri
  tes\, und glasierte Karotten\nCHF 17.50\n\n\nHEALTHY CHOICE\n------------
@@ -58,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
 DTSTART:20270107T113000
 DTEND:20270107T130000
-DTSTAMP:20270101T050957Z
+DTSTAMP:20270102T115852Z
 UID:five-moods-zug-2027-01-07-da0ded2246aa@5moods
 DESCRIPTION:DAILY'S\n-------\nRinds Hackfleischkugeln\nmit Peperoni-Champi
  gnonsauce\, Bratkartoffeln\, und Blumenkohl mit Ei\nCHF 15.90\n\n\nHEALTH
@@ -70,6 +70,23 @@ DESCRIPTION:DAILY'S\n-------\nRinds Hackfleischkugeln\nmit Peperoni-Champi
  ter\nCHF 21.90\n\n\nCHEF’S CHOICE\n-------------\nRaclette Classic\nmit
   Kartoffeln und Essiggemüse\nCHF 17.90\n(Vegetarisch\, Glutenfrei\, Lakt
  osefrei)
+LOCATION:Five Moods (Siemens\, Zug)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mittagsmenu: Five Moods (Siemens\, Zug)
+DTSTART:20270108T113000
+DTEND:20270108T130000
+DTSTAMP:20270102T115852Z
+UID:five-moods-zug-2027-01-08-cfb2edb5f7ee@5moods
+DESCRIPTION:DAILY'S\n-------\nJumbo Fischstäbchen\nmit Tataresauce\, Krä
+ uterreis und Blattspinat\nCHF 15.90\n\n\nHEALTHY CHOICE\n--------------\n
+ Gemüsebuffet\nim Free Choice inkludiert  Pro 100g\nCHF 3.90\n(Vegan\, La
+ ktosefrei)\n\n\nFREE CHOICE\n-----------\nSchweins Gyros\nmit Beilagen vom
+  Free Choice- und Salatbuffet.    pro 100g\nCHF 3.90\n(Glutenfrei\, Lakto
+ sefrei)\n\n\nTASTE OF ITALY\n--------------\nPizza & Pasta\nImmer von Mont
+ ag bis Donnerstag\nCHF 0.00\n\n\nCHEF’S CHOICE\n-------------\nVegetari
+ sche Frühlingsrollen\nSweet Chili Sauce\, Gebratener Reis\, Kimchigemüse
+ \nCHF 16.50\n(Vegetarisch\, Laktosefrei)
 LOCATION:Five Moods (Siemens\, Zug)
 END:VEVENT
 END:VCALENDAR
